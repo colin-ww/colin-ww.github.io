@@ -7,7 +7,7 @@
 
 
 Fun
-- [Kids' games](http://colin-ww.github.io/fun-games)
+- [TIMER-CHECK](http://colin-ww.github.io/TIMER-CHECK)
 
 <br>
 
